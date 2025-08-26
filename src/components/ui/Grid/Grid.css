@@ -1,0 +1,22 @@
+/* Стили для компонента Grid */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns, 3), 1fr);
+  gap: var(--grid-gap, 16px);
+  width: 100%;
+}
+
+/* Адаптивные стили для мобильных устройств */
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: repeat(var(--grid-columns, 2), 1fr);
+    gap: calc(var(--grid-gap, 16px) / 2);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+    gap: calc(var(--grid-gap, 16px) / 2);
+  }
+}
